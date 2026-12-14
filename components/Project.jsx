@@ -9,57 +9,65 @@ const Project = () => {
     {
       name: "AI Career Assistant",
       image: "/AI_Powered_Career_Assistant.png",
-      repo: "https://github.com/smabdullah958/AI-Career-Assistant",
-      link: "https://ai-career-assistant-lake.vercel.app/",
-      desc: `AI-powered career guidance platform:
+      repo: "https://github.com/smabdullah958/Job_Recommendation",
+      link: "https://job-recommendation-sand.vercel.app/",
+      desc: `AI-powered career platform:
 
-• ATS-friendly resume generator  
-• AI interview simulator (HR, Technical, CEO)  
-• Resume analyzer with ATS score, weaknesses & suggestions`,
+• ATS-friendly resume generation and PDF analysis
+• ATS score, role-readiness rating, strengths & AI suggestions
+• Top 6 matching jobs from LinkedIn and Indeed
+• AI mock interviews (HR, Technical & CEO)
+• Daily credit tracking, usage analytics & push notifications`,
     },
     {
       name: "Tourist Website",
       image: "/Tourist App.png",
-      repo: "https://github.com/smabdullah958/Ibnsahratravels",
-      link: "http://toursite.site/",
-      desc: `Travel booking platform:
+      repo: "https://github.com/smabdullah958/Toursite_App",
+      link: "https://toursite-app.vercel.app/",
+      desc: `Tourism booking platform:
 
-• Book destinations and travel packages  
-• Select transport options (car / bus seat)  
-• Smooth UI for trip planning and booking`,
+• Browse destinations and travel packages
+• Book private car tours or public bus seats
+• Select passengers and number of seats
+• Automatic 60% discount for children
+• Stripe online payments and pay-on-arrival`,
     },
     {
       name: "AI web application",
       image: "/PDFSummary.png",
       repo: "https://github.com/smabdullah958/PdfSummary",
       link: "https://chatsummary.vercel.app/",
-      desc: `AI document processing tool:
+      desc: `AI-powered PDF summarization platform:
 
-• Summarizes PDFs in multiple languages  
-• Supports short, normal, and long formats  
-• Fast AI-based text processing`,
+• Upload PDFs up to 5 MB or 100 pages
+• AI-powered document summarization
+• Ask follow-up questions about uploaded PDFs
+• Multiple languages (Urdu, English, Hindi, Balochi & Pashto)
+• Custom summary length and format (short, long, bullets & paragraphs)`,
     },
     {
-      name: "Digital Marketing Website",
-      image: "/Humexa_Adnest.png",
-      repo: "https://github.com/smabdullah958/humexaadnestPortfolio",
-      link: "https://www.humexaadnest.com",
-      desc: `Agency website for client business:
+      name: "Greene County",
+      image: "/greene_county.png",
+      link: "https://green-county-fertilizer.vercel.app/",
+      desc: `B2B company portfolio website:
 
-• Modern service-based landing page  
-• SEO optimized structure  
-• Designed for client conversion`,
+• Professional portfolio for an agricultural fertilizer business
+• Browse fertilizer products and offerings
+• Explore company profile and business services
+• Product presentation for potential business clients
+• Designed to support B2B interactions`,
     },
     {
       name: "Import Export Website",
       image: "/Portfolio.png",
       repo: "https://github.com/smabdullah958/world-link-company-",
       link: "https://world-link-company-orpin.vercel.app/",
-      desc: `Business website for import-export company:
+      desc: `Import-export company website:
 
-• Company profile and services showcase  
-• Clean UI for international clients  
-• Product and service presentation`,
+• Company profile and services showcase
+• Import and export business presentation
+• Product and service information
+• Professional interface for international clients`,
     },
     {
       name: "PDF Generator",
@@ -68,9 +76,10 @@ const Project = () => {
       link: "https://pdf-summary-generator.vercel.app/",
       desc: `AI-powered PDF summarization tool:
 
-• Multi-language support  
-• Adjustable summary length (short / medium / long)  
-• Structured AI output processing`,
+• Multi-language PDF summarization
+• Short, medium and long summaries
+• Structured AI-generated output
+• Simplified document content processing`,
     },
   ];
 
@@ -107,9 +116,9 @@ const Project = () => {
             {/* OVERLAY */}
             <div
               className="
-                absolute inset-0 
-                bg-black/70 sm:bg-black/80 
-                flex flex-col justify-center items-center 
+                absolute inset-0
+                bg-black/70 sm:bg-black/80
+                flex flex-col justify-center items-center
                 px-4 text-left
                 opacity-100 sm:opacity-0 sm:group-hover:opacity-100
                 transition-all duration-300
@@ -120,13 +129,15 @@ const Project = () => {
               </p>
 
               <div className="flex gap-3 mt-5">
-                <Link
-                  href={items.repo}
-                  target="_blank"
-                  className="px-4 py-2 bg-gray-700 rounded-lg text-sm hover:bg-gray-600 transition"
-                >
-                  Code
-                </Link>
+                {items.repo && (
+                  <Link
+                    href={items.repo}
+                    target="_blank"
+                    className="px-4 py-2 bg-gray-700 rounded-lg text-sm hover:bg-gray-600 transition"
+                  >
+                    Code
+                  </Link>
+                )}
 
                 <Link
                   href={items.link}
